@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kilau Motor Detailing – Fictional Prototype Site</title>
+<meta name="description" content="Fictional demo website for Kilau Motor Detailing, a car detailing service in Jakarta.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <a class="brand" href="#home">Kilau<span>Motor</span></a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">
+    <span class="sr">Menu</span><span class="bars" aria-hidden="true"></span>
+  </button>
+  <nav id="nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="home" class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">Car detailing · South Jakarta</p>
+      <h1 id="hero-title">Bring your car back to a like-new shine.</h1>
+      <p class="lead">Kilau Motor Detailing combines paint-safe products and experienced technicians for interior care, exterior polishing, and ceramic protection.</p>
+      <div class="cta">
+        <a class="btn" href="#packages">View Packages</a>
+        <a class="btn ghost" href="#contact">Book Now</a>
+      </div>
+      <ul class="stats" aria-label="Our highlights">
+        <li><strong>1,200+</strong> cars detailed</li>
+        <li><strong>4.9/5</strong> customer rating</li>
+        <li><strong>30-day</strong> warranty</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="packages" aria-labelledby="pkg-title">
+    <div class="wrap">
+      <h2 id="pkg-title">Package Comparison</h2>
+      <p class="sub">Choose the package that fits your needs. Prices are fictional, for demonstration only.</p>
+
+      <div class="cards">
+        <article class="card"><h3>Basic Wash</h3><p class="price">Rp 150,000</p><p>A thorough wash and quick vacuum. Ideal for routine upkeep.</p></article>
+        <article class="card featured"><span class="badge">Most popular</span><h3>Premium Detail</h3><p class="price">Rp 550,000</p><p>Body polish, interior care, and a long-lasting wax coating.</p></article>
+        <article class="card"><h3>Ceramic Shield</h3><p class="price">Rp 2,400,000</p><p>2-year ceramic protection with full paint correction.</p></article>
+      </div>
+
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Package comparison table (scrollable)">
+        <table>
+          <caption>Features of each package</caption>
+          <thead><tr><th scope="col">Feature</th><th scope="col">Basic Wash</th><th scope="col">Premium Detail</th><th scope="col">Ceramic Shield</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Exterior wash</th><td><span aria-label="Yes">✔</span></td><td><span aria-label="Yes">✔</span></td><td><span aria-label="Yes">✔</span></td></tr>
+            <tr><th scope="row">Interior vacuum</th><td><span aria-label="Yes">✔</span></td><td><span aria-label="Yes">✔</span></td><td><span aria-label="Yes">✔</span></td></tr>
+            <tr><th scope="row">Body polish</th><td><span aria-label="No">–</span></td><td><span aria-label="Yes">✔</span></td><td><span aria-label="Yes">✔</span></td></tr>
+            <tr><th scope="row">Leather &amp; dashboard care</th><td><span aria-label="No">–</span></td><td><span aria-label="Yes">✔</span></td><td><span aria-label="Yes">✔</span></td></tr>
+            <tr><th scope="row">Ceramic coating</th><td><span aria-label="No">–</span></td><td><span aria-label="No">–</span></td><td><span aria-label="Yes">✔</span></td></tr>
+            <tr><th scope="row">Duration</th><td>1 hour</td><td>4 hours</td><td>2 days</td></tr>
+            <tr><th scope="row">Warranty</th><td>–</td><td>30 days</td><td>2 years</td></tr>
+            <tr><th scope="row">Price</th><td>Rp 150,000</td><td>Rp 550,000</td><td>Rp 2,400,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap narrow">
+      <h2 id="contact-title">Send an Enquiry</h2>
+      <p class="sub">Fill in the form below. This is a prototype: no data is sent to any server.</p>
+
+      <form id="enquiry" novalidate>
+        <div class="field">
+          <label for="name">Full name <span aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+          <p class="error" id="name-err" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err">
+          <p class="error" id="email-err" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="phone">WhatsApp number <span aria-hidden="true">*</span></label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08123456789" required aria-describedby="phone-hint phone-err">
+          <p class="hint" id="phone-hint">Indonesian format, e.g. 08123456789 or +628123456789.</p>
+          <p class="error" id="phone-err" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="package">Package <span aria-hidden="true">*</span></label>
+          <select id="package" name="package" required aria-describedby="package-err">
+            <option value="">Select a package…</option>
+            <option>Basic Wash</option><option>Premium Detail</option><option>Ceramic Shield</option>
+          </select>
+          <p class="error" id="package-err" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="date">Preferred date <span aria-hidden="true">*</span></label>
+          <input id="date" name="date" type="date" required aria-describedby="date-err">
+          <p class="error" id="date-err" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="message">Message (max. 300 characters)</label>
+          <textarea id="message" name="message" rows="4" maxlength="300" aria-describedby="message-err"></textarea>
+          <p class="error" id="message-err" role="alert"></p>
+        </div>
+        <button class="btn" type="submit">Send Enquiry</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><p>© 2026 Kilau Motor Detailing — a fictional business for assessment purposes. Jl. Contoh Raya No. 12, South Jakarta.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
